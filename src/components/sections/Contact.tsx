@@ -31,7 +31,7 @@ export function Contact() {
           transition={{ duration: 0.5 }}
           className="text-center mb-12"
         >
-          <h2 className="text-sm font-mono text-indigo-400 mb-2">
+          <h2 className="text-sm font-mono text-emerald-400 mb-2">
             07. Contact
           </h2>
           <h3 className="text-3xl md:text-4xl font-bold text-[var(--foreground)]">
@@ -53,14 +53,14 @@ export function Contact() {
             className="space-y-4"
           >
             <div className="glass-card rounded-xl p-4 flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-indigo-500/10 flex items-center justify-center">
-                <Mail size={18} className="text-indigo-400" />
+              <div className="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
+                <Mail size={18} className="text-emerald-400" />
               </div>
               <div>
                 <p className="text-xs text-[var(--muted)]">Email</p>
                 <a
                   href={`mailto:${PERSONAL_INFO.email}`}
-                  className="text-sm text-[var(--foreground)] hover:text-indigo-400 transition-colors"
+                  className="text-sm text-[var(--foreground)] hover:text-emerald-400 transition-colors"
                 >
                   {PERSONAL_INFO.email}
                 </a>
@@ -68,8 +68,8 @@ export function Contact() {
             </div>
 
             <div className="glass-card rounded-xl p-4 flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-indigo-500/10 flex items-center justify-center">
-                <Phone size={18} className="text-indigo-400" />
+              <div className="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
+                <Phone size={18} className="text-emerald-400" />
               </div>
               <div>
                 <p className="text-xs text-[var(--muted)]">Phone</p>
@@ -80,8 +80,8 @@ export function Contact() {
             </div>
 
             <div className="glass-card rounded-xl p-4 flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-indigo-500/10 flex items-center justify-center">
-                <MapPin size={18} className="text-indigo-400" />
+              <div className="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
+                <MapPin size={18} className="text-emerald-400" />
               </div>
               <div>
                 <p className="text-xs text-[var(--muted)]">Location</p>
@@ -96,7 +96,7 @@ export function Contact() {
                 href={PERSONAL_INFO.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-lg glass-card flex items-center justify-center text-[var(--muted)] hover:text-[var(--foreground)] hover:border-indigo-500/30 transition-colors"
+                className="w-10 h-10 rounded-lg glass-card flex items-center justify-center text-[var(--muted)] hover:text-[var(--foreground)] hover:border-emerald-500/30 transition-colors"
                 aria-label="GitHub"
               >
                 <Github size={18} />
@@ -105,7 +105,7 @@ export function Contact() {
                 href={PERSONAL_INFO.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-lg glass-card flex items-center justify-center text-[var(--muted)] hover:text-[var(--foreground)] hover:border-indigo-500/30 transition-colors"
+                className="w-10 h-10 rounded-lg glass-card flex items-center justify-center text-[var(--muted)] hover:text-[var(--foreground)] hover:border-emerald-500/30 transition-colors"
                 aria-label="LinkedIn"
               >
                 <Linkedin size={18} />
@@ -137,7 +137,7 @@ export function Contact() {
                 onChange={(e) =>
                   setFormState((s) => ({ ...s, name: e.target.value }))
                 }
-                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-indigo-500/50 transition-colors"
+                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-emerald-500/50 transition-colors"
                 placeholder="Your name"
               />
             </div>
@@ -156,7 +156,7 @@ export function Contact() {
                 onChange={(e) =>
                   setFormState((s) => ({ ...s, email: e.target.value }))
                 }
-                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-indigo-500/50 transition-colors"
+                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-emerald-500/50 transition-colors"
                 placeholder="you@example.com"
               />
             </div>
@@ -175,14 +175,14 @@ export function Contact() {
                 onChange={(e) =>
                   setFormState((s) => ({ ...s, message: e.target.value }))
                 }
-                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-indigo-500/50 transition-colors resize-none"
+                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-emerald-500/50 transition-colors resize-none"
                 placeholder="What's on your mind?"
               />
             </div>
             <button
               type="submit"
               disabled={submitted}
-              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium rounded-lg bg-indigo-500 text-white hover:bg-indigo-600 disabled:opacity-50 transition-colors"
+              className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium rounded-lg bg-emerald-500 text-white hover:bg-emerald-600 disabled:opacity-50 transition-colors"
             >
               {submitted ? (
                 "Opening email client..."

@@ -36,12 +36,12 @@ export function Terminal() {
     <>
       <motion.button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full glass-card flex items-center justify-center hover:border-indigo-500/50 transition-colors"
+        className="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full glass-card flex items-center justify-center hover:border-emerald-500/50 transition-colors"
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.9 }}
         aria-label="Toggle terminal"
       >
-        <span className="font-mono text-sm text-indigo-400">&gt;_</span>
+        <span className="font-mono text-sm text-emerald-400">&gt;_</span>
       </motion.button>
 
       <AnimatePresence>
@@ -76,7 +76,7 @@ export function Terminal() {
               {history.map((entry, i) => (
                 <div key={i}>
                   <div className="flex items-center gap-2">
-                    <span className="text-indigo-400">❯</span>
+                    <span className="text-emerald-400">❯</span>
                     <span className="text-[var(--foreground)]">{entry.input}</span>
                   </div>
                   <pre className="text-[var(--muted)] whitespace-pre-wrap ml-4 mt-1">
@@ -85,7 +85,7 @@ export function Terminal() {
                 </div>
               ))}
               <div className="flex items-center gap-2">
-                <span className="text-indigo-400">❯</span>
+                <span className="text-emerald-400">❯</span>
                 <input
                   ref={inputRef}
                   type="text"
@@ -94,7 +94,7 @@ export function Terminal() {
                   onKeyDown={(e) => {
                     if (e.key === "Enter") handleCommand(input)
                   }}
-                  className="flex-1 bg-transparent outline-none text-[var(--foreground)] caret-indigo-400"
+                  className="flex-1 bg-transparent outline-none text-[var(--foreground)] caret-emerald-400"
                   autoFocus
                   spellCheck={false}
                   aria-label="Terminal input"

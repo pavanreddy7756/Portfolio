@@ -5,8 +5,8 @@
 :root {
   --background: #0a0a0a;
   --foreground: #fafafa;
-  --accent: #6366f1;
-  --accent-secondary: #8b5cf6;
+  --accent: #10b981;
+  --accent-secondary: #34d399;
   --muted: #888888;
   --card: rgba(255, 255, 255, 0.03);
   --border-color: rgba(255, 255, 255, 0.08);
@@ -15,8 +15,8 @@
 .light {
   --background: #fafafa;
   --foreground: #0a0a0a;
-  --accent: #6366f1;
-  --accent-secondary: #8b5cf6;
+  --accent: #10b981;
+  --accent-secondary: #34d399;
   --muted: #666666;
   --card: rgba(0, 0, 0, 0.02);
   --border-color: rgba(0, 0, 0, 0.08);
@@ -71,7 +71,7 @@ body::before {
 
 /* Selection */
 ::selection {
-  background: rgba(99, 102, 241, 0.3);
+  background: rgba(16, 185, 129, 0.3);
   color: var(--foreground);
 }
 
@@ -86,39 +86,13 @@ body::before {
 }
 
 .glass-card:hover {
-  border-color: rgba(99, 102, 241, 0.3);
-  box-shadow: 0 0 30px rgba(99, 102, 241, 0.05);
+  border-color: rgba(16, 185, 129, 0.3);
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.05);
 }
 
-/* Gradient text */
-.gradient-text {
-  background: linear-gradient(135deg, #6366f1, #8b5cf6, #a855f7);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* Animated gradient border */
-.gradient-border {
-  position: relative;
-}
-
-.gradient-border::before {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  padding: 1px;
-  background: linear-gradient(135deg, #6366f1, #8b5cf6, transparent, transparent);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.gradient-border:hover::before {
-  opacity: 1;
+/* Accent text */
+.accent-text {
+  color: #10b981;
 }
 
 @layer utilities {

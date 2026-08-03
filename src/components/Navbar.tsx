@@ -48,9 +48,9 @@ export function Navbar() {
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
           <a
             href="#"
-            className="font-bold text-lg text-[var(--foreground)] hover:text-indigo-400 transition-colors"
+            className="font-bold text-lg text-[var(--foreground)] hover:text-emerald-400 transition-colors"
           >
-            PR<span className="text-indigo-400">.</span>
+            PR<span className="text-emerald-400">.</span>
           </a>
 
           {/* Desktop nav */}
@@ -70,7 +70,7 @@ export function Navbar() {
                   {activeSection === link.href.slice(1) && (
                     <motion.div
                       layoutId="nav-indicator"
-                      className="absolute -bottom-1 left-0 right-0 h-px bg-indigo-400"
+                      className="absolute -bottom-1 left-0 right-0 h-px bg-emerald-400"
                     />
                   )}
                 </a>
@@ -80,7 +80,7 @@ export function Navbar() {
 
           <a
             href="#contact"
-            className="hidden md:inline-flex items-center px-4 py-2 text-sm font-medium rounded-lg bg-indigo-500 text-white hover:bg-indigo-600 transition-colors"
+            className="hidden md:inline-flex items-center px-4 py-2 text-sm font-medium rounded-lg bg-emerald-500 text-white hover:bg-emerald-600 transition-colors"
           >
             Get in Touch
           </a>
@@ -124,7 +124,7 @@ export function Navbar() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: i * 0.1 }}
                     onClick={() => setMobileOpen(false)}
-                    className="text-2xl font-semibold text-[var(--foreground)] hover:text-indigo-400 transition-colors"
+                    className="text-2xl font-semibold text-[var(--foreground)] hover:text-emerald-400 transition-colors"
                   >
                     {link.label}
                   </motion.a>

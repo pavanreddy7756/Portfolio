@@ -45,8 +45,8 @@ const config: Config = {
           "50%": { transform: "translateY(-20px)" },
         },
         glow: {
-          "0%": { boxShadow: "0 0 5px var(--accent), 0 0 10px var(--accent)" },
-          "100%": { boxShadow: "0 0 10px var(--accent), 0 0 20px var(--accent), 0 0 30px var(--accent)" },
+          "0%": { boxShadow: "0 0 5px rgba(16,185,129,0.2)" },
+          "100%": { boxShadow: "0 0 12px rgba(16,185,129,0.3)" },
         },
       },
     },

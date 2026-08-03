@@ -34,12 +34,12 @@ export function ProjectCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.6, delay: index * 0.2 }}
-      className="glass-card gradient-border rounded-2xl overflow-hidden"
+      className="glass-card rounded-2xl overflow-hidden"
     >
       {/* Header image placeholder */}
-      <div className="relative h-48 md:h-56 bg-gradient-to-br from-indigo-500/10 via-purple-500/10 to-pink-500/10 flex items-center justify-center border-b border-[var(--border-color)]">
+      <div className="relative h-48 md:h-56 bg-emerald-500/5 flex items-center justify-center border-b border-[var(--border-color)]">
         <div className="text-center">
-          <h3 className="text-2xl font-bold gradient-text">{title}</h3>
+          <h3 className="text-2xl font-bold text-[var(--foreground)]">{title}</h3>
           <p className="text-sm text-[var(--muted)] mt-1">{tagline}</p>
         </div>
         <div className="absolute top-4 right-4">
@@ -62,7 +62,7 @@ export function ProjectCard({
                 key={i}
                 className="flex items-start gap-2 text-sm text-[var(--muted)]"
               >
-                <span className="text-indigo-400 mt-0.5 shrink-0">▹</span>
+                <span className="text-emerald-400 mt-0.5 shrink-0">▹</span>
                 {feature}
               </li>
             ))}
@@ -77,7 +77,7 @@ export function ProjectCard({
             {patterns.map((pattern) => (
               <span
                 key={pattern}
-                className="px-2.5 py-1 text-xs rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20"
+                className="px-2.5 py-1 text-xs rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20"
               >
                 {pattern}
               </span>
@@ -93,7 +93,7 @@ export function ProjectCard({
             {tech.map((t) => (
               <span
                 key={t}
-                className="px-2.5 py-1 text-xs rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20"
+                className="px-2.5 py-1 text-xs rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20"
               >
                 {t}
               </span>
@@ -106,7 +106,7 @@ export function ProjectCard({
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-indigo-500 text-white hover:bg-indigo-600 transition-colors"
+            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-emerald-500 text-white hover:bg-emerald-600 transition-colors"
           >
             <ExternalLink size={14} />
             Live Demo
@@ -115,7 +115,7 @@ export function ProjectCard({
             href={github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-[var(--border-color)] text-[var(--foreground)] hover:border-indigo-500/50 transition-colors"
+            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-[var(--border-color)] text-[var(--foreground)] hover:border-emerald-500/50 transition-colors"
           >
             <Github size={14} />
             Source Code

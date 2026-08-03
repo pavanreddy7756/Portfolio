@@ -27,7 +27,7 @@ export function Skills() {
           transition={{ duration: 0.5 }}
           className="mb-12"
         >
-          <h2 className="text-sm font-mono text-indigo-400 mb-2">04. Skills</h2>
+          <h2 className="text-sm font-mono text-emerald-400 mb-2">04. Skills</h2>
           <h3 className="text-3xl md:text-4xl font-bold text-[var(--foreground)]">
             Tech I work with
           </h3>
@@ -46,7 +46,7 @@ export function Skills() {
                   <motion.span
                     key={skill}
                     whileHover={{ scale: 1.05 }}
-                    className="px-2.5 py-1.5 text-xs rounded-md bg-[var(--foreground)]/5 text-[var(--muted)] border border-[var(--border-color)] hover:border-indigo-500/30 hover:text-indigo-300 transition-colors"
+                    className="px-2.5 py-1.5 text-xs rounded-md bg-[var(--foreground)]/5 text-[var(--muted)] border border-[var(--border-color)] hover:border-emerald-500/30 hover:text-emerald-300 transition-colors"
                   >
                     {skill}
                   </motion.span>

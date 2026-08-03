@@ -95,9 +95,12 @@ export const EXPERIENCE = [
     period: "Jan 2024 – May 2024",
     domains: [
       {
-        title: "Enterprise Development",
+        title: "Full-Stack Enterprise Development",
         bullets: [
-          "Developed full-stack features for enterprise applications using ASP.NET Core, SQL Server, and React",
+          "Built full-stack features for enterprise applications using ASP.NET Core, SQL Server, and React",
+          "Developed an HR Leave Management system — end-to-end CRUD with approval workflows, role-based access, and clean REST API design",
+          "Built a CRM application with contact management, lead tracking, and activity logging using .NET backend and React frontend",
+          "Implemented responsive React UIs with component-based architecture and API integration",
         ],
       },
     ],
@@ -109,9 +112,11 @@ export const EXPERIENCE = [
     period: "May 2023 – Jul 2023",
     domains: [
       {
-        title: "Backend Services",
+        title: "API Development & Backend Services",
         bullets: [
-          "Built backend services and REST APIs using Node.js",
+          "Designed and built RESTful APIs using Node.js and Express with proper routing, middleware, and error handling",
+          "Implemented CRUD operations, authentication endpoints, and data validation layers",
+          "Worked with MongoDB for data persistence and wrote clean, testable service layers",
         ],
       },
     ],
@@ -187,6 +192,36 @@ export const PROJECTS = [
       "Python",
       "Google Gemini Vision",
       "MongoDB",
+    ],
+  },
+  {
+    title: "DragCSS",
+    tagline: "Visual CSS editor Chrome extension for AI workflows",
+    status: "Published on Chrome Web Store",
+    url: "https://chromewebstore.google.com/detail/dragcss-%E2%80%94-copy-visual-css/ckhcfpfcfojacfkkpcpbnpeeegolebnj",
+    github: "https://github.com/pavanreddy7756/DragCSS_AI",
+    description:
+      "A Chrome DevTool that turns any webpage into a visual CSS editor. Drag elements to reposition them, then export the CSS diff — formatted for GitHub Copilot, ChatGPT, Claude, or Cursor.",
+    features: [
+      "Drag-to-reposition any element with live visual feedback",
+      "Exports CSS diff (before → after) with smart selector generation",
+      "AI-optimized prompt format for Copilot, ChatGPT, Claude, Cursor",
+      "Works on any site — Bootstrap, Tailwind, MUI, enterprise UIs",
+      "Tracks 30+ CSS properties: position, margin, flexbox, grid, transform",
+      "One-click reset, badge counter for modified elements",
+      "Zero data collection — fully client-side, no external requests",
+    ],
+    patterns: [
+      "MutationObserver",
+      "Computed Style Diffing",
+      "Smart Selector Generation",
+      "Chrome Extension APIs",
+    ],
+    tech: [
+      "JavaScript",
+      "Chrome Extensions API",
+      "CSS",
+      "DOM APIs",
     ],
   },
 ] as const

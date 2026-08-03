@@ -6,7 +6,7 @@ export function FloatingOrbs() {
   return (
     <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
       <motion.div
-        className="absolute top-1/4 -left-32 w-96 h-96 rounded-full bg-indigo-500/10 blur-[100px]"
+        className="absolute top-1/4 -left-32 w-96 h-96 rounded-full bg-emerald-500/5 blur-[100px]"
         animate={{
           y: [0, -30, 0],
           x: [0, 20, 0],
@@ -18,7 +18,7 @@ export function FloatingOrbs() {
         }}
       />
       <motion.div
-        className="absolute top-3/4 -right-32 w-80 h-80 rounded-full bg-purple-500/10 blur-[100px]"
+        className="absolute top-3/4 -right-32 w-80 h-80 rounded-full bg-emerald-500/5 blur-[100px]"
         animate={{
           y: [0, 40, 0],
           x: [0, -20, 0],
@@ -30,7 +30,7 @@ export function FloatingOrbs() {
         }}
       />
       <motion.div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-indigo-600/5 blur-[120px]"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-emerald-500/3 blur-[120px]"
         animate={{
           scale: [1, 1.1, 1],
         }}

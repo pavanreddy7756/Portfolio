@@ -31,9 +31,9 @@ export function BentoCard({ title, children, className, index = 0 }: BentoCardPr
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      className={cn("glass-card gradient-border p-6 rounded-2xl", className)}
+      className={cn("glass-card p-6 rounded-2xl", className)}
     >
-      <h3 className="text-sm font-semibold text-indigo-400 uppercase tracking-wider mb-4">
+      <h3 className="text-sm font-semibold text-emerald-400 uppercase tracking-wider mb-4">
         {title}
       </h3>
       {children}

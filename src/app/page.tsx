@@ -9,10 +9,12 @@ import { Education } from "@/components/sections/Education"
 import { Contact } from "@/components/sections/Contact"
 import { Footer } from "@/components/Footer"
 import { FloatingOrbs } from "@/components/ui/FloatingOrbs"
+import { CursorGlow } from "@/components/ui/CursorGlow"
 
 export default function Home() {
   return (
     <main className="relative min-h-screen overflow-x-hidden">
+      <CursorGlow />
       <FloatingOrbs />
       <Navbar />
       <Hero />

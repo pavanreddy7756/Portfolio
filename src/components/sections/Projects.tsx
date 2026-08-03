@@ -15,7 +15,7 @@ export function Projects() {
           transition={{ duration: 0.5 }}
           className="mb-12"
         >
-          <h2 className="text-sm font-mono text-indigo-400 mb-2">03. Projects</h2>
+          <h2 className="text-sm font-mono text-emerald-400 mb-2">03. Projects</h2>
           <h3 className="text-3xl md:text-4xl font-bold text-[var(--foreground)]">
             What I&apos;ve built
           </h3>

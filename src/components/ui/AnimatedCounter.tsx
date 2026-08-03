@@ -37,7 +37,7 @@ export function AnimatedCounter({ value, suffix = "", label, duration = 2000 }: 
 
   return (
     <div ref={ref} className="text-center">
-      <div className="text-3xl md:text-4xl font-bold gradient-text">
+      <div className="text-3xl md:text-4xl font-bold text-emerald-400">
         {value < 10 ? (count === 0 && !hasAnimated.current ? "0" : `<${count}`) : count.toLocaleString()}
         {suffix}
       </div>

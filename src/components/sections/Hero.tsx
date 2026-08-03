@@ -45,7 +45,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <p className="text-sm font-mono text-indigo-400 mb-4 tracking-wide">
+          <p className="text-sm font-mono text-emerald-400 mb-4 tracking-wide">
             Hi, I&apos;m
           </p>
         </motion.div>
@@ -57,7 +57,7 @@ export function Hero() {
           className="text-4xl md:text-6xl lg:text-7xl font-bold text-[var(--foreground)] mb-4"
         >
           {PERSONAL_INFO.name.split(" ").slice(0, -1).join(" ")}{" "}
-          <span className="gradient-text">
+          <span className="text-emerald-400">
             {PERSONAL_INFO.name.split(" ").slice(-1)}
           </span>
         </motion.h1>
@@ -70,7 +70,7 @@ export function Hero() {
         >
           <span className="text-xl md:text-2xl text-[var(--muted)]">
             {displayText}
-            <span className="inline-block w-0.5 h-6 bg-indigo-400 ml-0.5 animate-pulse" />
+            <span className="inline-block w-0.5 h-6 bg-emerald-400 ml-0.5 animate-pulse" />
           </span>
         </motion.div>
 
@@ -80,8 +80,8 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-base md:text-lg text-[var(--muted)] max-w-2xl mx-auto mb-8 leading-relaxed"
         >
-          Building multi-agent AI systems & production SaaS at Deloitte USI.
-          <br className="hidden sm:inline" />I ship features end-to-end and own what I build.
+          Building multi-agent AI systems at Deloitte USI.
+          <br className="hidden sm:inline" />Shipping my own SaaS products on the side.
         </motion.p>
 
         <motion.div
@@ -92,14 +92,14 @@ export function Hero() {
         >
           <a
             href="#projects"
-            className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg bg-indigo-500 text-white hover:bg-indigo-600 transition-colors"
+            className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg bg-emerald-500 text-white hover:bg-emerald-600 transition-colors"
           >
             View My Work
             <ExternalLink size={14} />
           </a>
           <a
             href="#contact"
-            className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg border border-[var(--border-color)] text-[var(--foreground)] hover:border-indigo-500/50 transition-colors"
+            className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg border border-[var(--border-color)] text-[var(--foreground)] hover:border-emerald-500/50 transition-colors"
           >
             Get in Touch
           </a>
