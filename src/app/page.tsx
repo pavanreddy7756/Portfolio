@@ -10,10 +10,12 @@ import { Contact } from "@/components/sections/Contact"
 import { Footer } from "@/components/Footer"
 import { FloatingOrbs } from "@/components/ui/FloatingOrbs"
 import { CursorGlow } from "@/components/ui/CursorGlow"
+import { ScrollProgress } from "@/components/ui/ScrollProgress"
 
 export default function Home() {
   return (
     <main className="relative min-h-screen overflow-x-hidden">
+      <ScrollProgress />
       <CursorGlow />
       <FloatingOrbs />
       <Navbar />

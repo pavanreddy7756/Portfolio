@@ -5,6 +5,8 @@ import { motion } from "framer-motion"
 import { PERSONAL_INFO, ROLES } from "@/lib/constants"
 import { Github, Linkedin, Mail, ExternalLink, ChevronDown } from "lucide-react"
 import { Terminal } from "@/components/ui/Terminal"
+import { MagneticButton } from "@/components/ui/MagneticButton"
+import { TextScramble } from "@/components/ui/TextScramble"
 
 export function Hero() {
   const [roleIndex, setRoleIndex] = useState(0)
@@ -56,9 +58,9 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-4xl md:text-6xl lg:text-7xl font-bold text-[var(--foreground)] mb-4"
         >
-          {PERSONAL_INFO.name.split(" ").slice(0, -1).join(" ")}{" "}
+          <TextScramble text={PERSONAL_INFO.name.split(" ").slice(0, -1).join(" ")} />{" "}
           <span className="text-emerald-400">
-            {PERSONAL_INFO.name.split(" ").slice(-1)}
+            <TextScramble text={PERSONAL_INFO.name.split(" ").slice(-1)[0]} />
           </span>
         </motion.h1>
 
@@ -90,19 +92,13 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="flex flex-wrap items-center justify-center gap-4 mb-12"
         >
-          <a
-            href="#projects"
-            className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg bg-emerald-500 text-white hover:bg-emerald-600 transition-colors"
-          >
+          <MagneticButton href="#projects" className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg bg-emerald-500 text-white hover:bg-emerald-600 transition-colors">
             View My Work
             <ExternalLink size={14} />
-          </a>
-          <a
-            href="#contact"
-            className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg border border-[var(--border-color)] text-[var(--foreground)] hover:border-emerald-500/50 transition-colors"
-          >
+          </MagneticButton>
+          <MagneticButton href="#contact" className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium rounded-lg border border-[var(--border-color)] text-[var(--foreground)] hover:border-emerald-500/50 transition-colors">
             Get in Touch
-          </a>
+          </MagneticButton>
         </motion.div>
 
         <motion.div

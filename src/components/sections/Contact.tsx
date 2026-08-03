@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { motion } from "framer-motion"
 import { PERSONAL_INFO } from "@/lib/constants"
-import { Send, Mail, MapPin, Phone, Github, Linkedin } from "lucide-react"
+import { Send, Mail, MapPin, Github, Linkedin } from "lucide-react"
 
 export function Contact() {
   const [formState, setFormState] = useState({
@@ -69,18 +69,6 @@ export function Contact() {
 
             <div className="glass-card rounded-xl p-4 flex items-center gap-3">
               <div className="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
-                <Phone size={18} className="text-emerald-400" />
-              </div>
-              <div>
-                <p className="text-xs text-[var(--muted)]">Phone</p>
-                <p className="text-sm text-[var(--foreground)]">
-                  {PERSONAL_INFO.phone}
-                </p>
-              </div>
-            </div>
-
-            <div className="glass-card rounded-xl p-4 flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
                 <MapPin size={18} className="text-emerald-400" />
               </div>
               <div>
@@ -137,7 +125,7 @@ export function Contact() {
                 onChange={(e) =>
                   setFormState((s) => ({ ...s, name: e.target.value }))
                 }
-                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-emerald-500/50 transition-colors"
+                className="w-full px-4 py-2.5 rounded-lg bg-white/5 border border-[var(--border-color)] text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-emerald-500/50 transition-colors"
                 placeholder="Your name"
               />
             </div>
@@ -156,7 +144,7 @@ export function Contact() {
                 onChange={(e) =>
                   setFormState((s) => ({ ...s, email: e.target.value }))
                 }
-                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-emerald-500/50 transition-colors"
+                className="w-full px-4 py-2.5 rounded-lg bg-white/5 border border-[var(--border-color)] text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-emerald-500/50 transition-colors"
                 placeholder="you@example.com"
               />
             </div>
@@ -175,7 +163,7 @@ export function Contact() {
                 onChange={(e) =>
                   setFormState((s) => ({ ...s, message: e.target.value }))
                 }
-                className="w-full px-4 py-2.5 rounded-lg bg-[var(--foreground)]/5 border border-[var(--border-color)] text-sm text-[var(--foreground)] placeholder:text-[var(--muted)]/50 focus:outline-none focus:border-emerald-500/50 transition-colors resize-none"
+                className="w-full px-4 py-2.5 rounded-lg bg-white/5 border border-[var(--border-color)] text-sm text-white placeholder:text-white/30 focus:outline-none focus:border-emerald-500/50 transition-colors resize-none"
                 placeholder="What's on your mind?"
               />
             </div>

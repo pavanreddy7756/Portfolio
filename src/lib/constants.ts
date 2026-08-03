@@ -4,9 +4,8 @@ export const PERSONAL_INFO = {
   company: "Deloitte USI",
   location: "Hyderabad, India",
   email: "suggupavanreddy@gmail.com",
-  phone: "+91-7780595456",
-  github: "https://github.com/suggupavanreddy",
-  linkedin: "https://linkedin.com/in/suggupavanreddy",
+  github: "https://github.com/pavanreddy7756",
+  linkedin: "https://www.linkedin.com/in/pavan-reddy-suggu-651788259/",
   product: "https://speakcv.live",
 } as const
 
@@ -65,6 +64,7 @@ export const EXPERIENCE = [
         title: "Skills Management System",
         bullets: [
           "Working on Deloitte's enterprise Skills Management System for tracking and developing employee skills organization-wide",
+          "Built AI-driven semantic search — vectorized the skills database using OpenAI text embeddings stored in ChromaDB on Azure, enabling meaning-based skill discovery instead of keyword matching (e.g., searching \"cloud infrastructure\" surfaces AWS, Azure, Terraform)",
           "Led database migration from SQL Server to PostgreSQL — migrated schemas, stored procedures, and optimized for Postgres-native features",
           "Integrated Adobe Analytics for comprehensive user behavior tracking and platform usage insights",
         ],
@@ -299,7 +299,7 @@ export const TERMINAL_COMMANDS: Record<string, string> = {
     "1. Multi-Agent AI Systems\n2. Full-Stack Engineering\n3. Next.js / React\n4. Python / FastAPI\n5. System Design",
   projects:
     '1. SpeakCV (speakcv.live) — AI voice-to-resume SaaS\n2. OutfitAI — AI wardrobe & outfit recommendations',
-  contact: "suggupavanreddy@gmail.com | +91-7780595456",
+  contact: "suggupavanreddy@gmail.com",
   "sudo hire me":
     "Permission granted ✓ — Let's build something extraordinary together.",
   help: "Available commands: whoami, skills --top, projects, contact, sudo hire me, clear",

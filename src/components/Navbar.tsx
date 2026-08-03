@@ -60,19 +60,19 @@ export function Navbar() {
                 <a
                   href={link.href}
                   className={cn(
-                    "text-sm transition-colors relative",
+                    "text-sm transition-colors relative group py-1",
                     activeSection === link.href.slice(1)
                       ? "text-[var(--foreground)]"
                       : "text-[var(--muted)] hover:text-[var(--foreground)]"
                   )}
                 >
                   {link.label}
-                  {activeSection === link.href.slice(1) && (
-                    <motion.div
-                      layoutId="nav-indicator"
-                      className="absolute -bottom-1 left-0 right-0 h-px bg-emerald-400"
-                    />
-                  )}
+                  <span className={cn(
+                    "absolute -bottom-0.5 left-1/2 -translate-x-1/2 h-px bg-emerald-400 transition-all duration-300",
+                    activeSection === link.href.slice(1)
+                      ? "w-full"
+                      : "w-0 group-hover:w-full"
+                  )} />
                 </a>
               </li>
             ))}

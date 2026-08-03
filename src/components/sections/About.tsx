@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { BIO, STATS } from "@/lib/constants"
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter"
+import { TextScramble } from "@/components/ui/TextScramble"
 
 export function About() {
   return (
@@ -15,7 +16,7 @@ export function About() {
           transition={{ duration: 0.5 }}
           className="mb-12"
         >
-          <h2 className="text-sm font-mono text-emerald-400 mb-2">01. About</h2>
+          <h2 className="text-sm font-mono text-emerald-400 mb-2"><TextScramble text="01. About" /></h2>
           <h3 className="text-3xl md:text-4xl font-bold text-[var(--foreground)]">
             Who I am
           </h3>

@@ -1,35 +1,40 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useEffect, useRef } from "react"
 
 export function CursorGlow() {
-  const [position, setPosition] = useState({ x: 0, y: 0 })
-  const [visible, setVisible] = useState(false)
+  const glowRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches
     if (prefersReduced) return
 
+    const el = glowRef.current
+    if (!el) return
+
+    let visible = false
+
     const handleMove = (e: MouseEvent) => {
-      setPosition({ x: e.clientX, y: e.clientY })
-      if (!visible) setVisible(true)
+      if (!visible) {
+        el.style.opacity = "1"
+        visible = true
+      }
+      el.style.transform = `translate(${e.clientX - 160}px, ${e.clientY - 160}px)`
     }
 
-    const handleLeave = () => setVisible(false)
-    const handleEnter = () => setVisible(true)
+    const handleLeave = () => {
+      el.style.opacity = "0"
+      visible = false
+    }
 
-    window.addEventListener("mousemove", handleMove)
+    window.addEventListener("mousemove", handleMove, { passive: true })
     document.addEventListener("mouseleave", handleLeave)
-    document.addEventListener("mouseenter", handleEnter)
 
     return () => {
       window.removeEventListener("mousemove", handleMove)
       document.removeEventListener("mouseleave", handleLeave)
-      document.removeEventListener("mouseenter", handleEnter)
     }
-  }, [visible])
-
-  if (!visible) return null
+  }, [])
 
   return (
     <div
@@ -37,8 +42,8 @@ export function CursorGlow() {
       aria-hidden="true"
     >
       <div
-        className="absolute w-80 h-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-emerald-500/[0.04] blur-[80px] transition-transform duration-200 ease-out"
-        style={{ left: position.x, top: position.y }}
+        ref={glowRef}
+        className="w-80 h-80 rounded-full bg-emerald-500/[0.04] blur-[80px] opacity-0 will-change-transform"
       />
     </div>
   )
